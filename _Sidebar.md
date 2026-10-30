@@ -20,7 +20,7 @@
 - [Command Line](Command-Line)
 - [Data and Backups](Data-and-Backups)
 - [Updating](Updating)
-- [Update E-mails](Update-E-mails)
+- [Update Emails](Update-Emails)
 - [Security Notes](Security-Notes)
 
 **Reference**
