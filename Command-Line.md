@@ -14,4 +14,4 @@ repopulse serve [--host 127.0.0.1] [--port 9000] [--no-scheduler]   # what the s
 repopulse --config FILE ... / --version
 ```
 
-`set-notify` and `test-email` belong to the [Update E-mails](Update-E-mails); `--config` is on [Configuration Reference](Configuration-Reference). The installer options are on [Install on Windows](Install-on-Windows), [Install on Linux](Install-on-Linux) and [Updating](Updating).
+`set-notify` and `test-email` belong to the [Update Emails](Update-Emails); `--config` is on [Configuration Reference](Configuration-Reference). The installer options are on [Install on Windows](Install-on-Windows), [Install on Linux](Install-on-Linux) and [Updating](Updating).
