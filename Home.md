@@ -36,7 +36,7 @@ The page loads nothing from the internet: fonts and Chart.js are included.
 - [Command Line](Command-Line)
 - [Data and Backups](Data-and-Backups)
 - [Updating](Updating): by hand or automatically.
-- [Update E-mails](Update-E-mails)
+- [Update Emails](Update-Emails)
 - [Security Notes](Security-Notes)
 - [Credits](Credits)
 
