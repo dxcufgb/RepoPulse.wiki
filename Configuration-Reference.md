@@ -28,4 +28,4 @@ Restart RepoPulse after changing it (Linux: `sudo systemctl restart repopulse`, 
 
 If the dashboard is reachable from the internet, put it behind a reverse proxy with https and set `behind_proxy` and `secure_cookies` to `true`, and let RepoPulse listen on `127.0.0.1` only (or list the proxy in `trusted_proxies`), so nobody can reach it around the proxy. Example for Caddy: `stats.example.com { reverse_proxy localhost:8080 }`.
 
-The update e-mail settings are not in `config.json`; they are stored in the database. See [Update E-mails](Update-E-mails).
+The update e-mail settings are not in `config.json`; they are stored in the database. See [Update Emails](Update-Emails).
