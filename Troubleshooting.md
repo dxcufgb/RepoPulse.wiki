@@ -31,4 +31,4 @@ The new version did not answer and putting the backup back failed too. The log s
 The run goes on without it. See [Updating](Updating#token-optional).
 
 **I get an update e-mail every day.**
-A check that keeps failing e-mails you every day until it is fixed. The log of the run is in the e-mail. See [Update E-mails](Update-E-mails).
+A check that keeps failing e-mails you every day until it is fixed. The log of the run is in the e-mail. See [Update Emails](Update-Emails).
