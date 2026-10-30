@@ -37,7 +37,7 @@ Like the other dxcufgb servers and bots:
 
 ## Installer options
 
-`sudo ./install.sh --help` lists every option. The update options are on [Updating](Updating#automatic-updates), `--set-notify` on [Update E-mails](Update-E-mails) and `--migrate-from DIR` / `--no-migrate` on [Moving an Older Install](Moving-an-Older-Install).
+`sudo ./install.sh --help` lists every option. The update options are on [Updating](Updating#automatic-updates), `--set-notify` on [Update Emails](Update-Emails) and `--migrate-from DIR` / `--no-migrate` on [Moving an Older Install](Moving-an-Older-Install).
 
 Unattended: `--yes` asks nothing; the admin account comes from `REPOPULSE_ADMIN_USERNAME` and `REPOPULSE_ADMIN_PASSWORD`:
 
