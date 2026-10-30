@@ -68,4 +68,4 @@ It is stored in `/etc/repopulse/updater-token` (root only) or `C:\ProgramData\Re
 - An update restarts RepoPulse (a few seconds without the dashboard; logins stay valid).
 - The first update **to** this version is done by the previous version's updater, if any.
 
-E-mails about installed, rolled-back and failed updates: see [Update E-mails](Update-E-mails).
+E-mails about installed, rolled-back and failed updates: see [Update Emails](Update-Emails).
